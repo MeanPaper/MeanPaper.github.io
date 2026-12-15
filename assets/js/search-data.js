@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-projects",
           title: "projects",
-          description: "A growing collection of my cool projects.",
+          description: "A growing collection of my interesting projects.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -22,6 +22,13 @@ ninja.data = [{
           section: "Navigation",
           handler: () => {
             window.location.href = "/repositories/";
+          },
+        },{id: "nav-cv",
+          title: "cv",
+          description: "Dongming Liu&#39;s experience, education, projects, and technical skills.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
           },
         },{id: "nav-teaching",
           title: "teaching",
@@ -468,14 +475,14 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
-            },},{id: "projects-ready-to-serve-tash-bin",
-          title: 'Ready-to-Serve Tash Bin',
-          description: "An autonomous trash bin that helps people with limited mobility collect trashes",
+            },},{id: "projects-ready-to-serve-trash-bin",
+          title: 'Ready-to-Serve Trash Bin',
+          description: "A gesture-controlled trash bin designed for people with limited mobility.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ready-to-serve-trashbin/";
-            },},{id: "projects-risc-v-pipeline-proccessor",
-          title: 'RISC-V Pipeline Proccessor',
-          description: "A Pipeline implementation of RV32I Processor with additional advanced features",
+            },},{id: "projects-pipelined-risc-v-processor",
+          title: 'Pipelined RISC-V Processor',
+          description: "A pipelined implementation of the RV32I instruction set.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/riscv-pipeline/";
             },},{
