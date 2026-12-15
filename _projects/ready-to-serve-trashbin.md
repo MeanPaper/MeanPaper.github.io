@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Ready-to-Serve Tash Bin
-description: An autonomous trash bin that helps people with limited mobility collect trashes
+title: Ready-to-Serve Trash Bin
+description: A gesture-controlled trash bin designed for people with limited mobility.
 img: assets/img/ready-to-serve-trashbin.png
 redirect: https://github.com/MeanPaper/ready_to_serve_trash_bin/
 importance: 1

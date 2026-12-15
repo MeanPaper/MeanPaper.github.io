@@ -1,7 +1,7 @@
 ---
 layout: page
-title: RISC-V Pipeline Proccessor
-description: A Pipeline implementation of RV32I Processor with additional advanced features
+title: Pipelined RISC-V Processor
+description: A pipelined implementation of the RV32I instruction set.
 img: assets/img/RISCV-cpu-image.png
 importance: 1
 category: projects
